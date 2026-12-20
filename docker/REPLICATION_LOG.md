@@ -163,4 +163,4 @@ Build logs, run logs (`run_<env>.log`), outputs (`out_<env>/`, with curve.csv) a
 ## Maintenance (2026-12-20)
 
 - The GHCR image build (GitHub Actions, osrr-docker.yml) failed because the default base image, osrr/hongbiaoz__autonomous_exploration_development_environment:demo, exists only on a local host. BASE now defaults to the same image as published on GHCR (ghcr.io/opensourceroboticsrepos/hongbiaoz__autonomous_exploration_development_environment:demo); the local tag still works with --build-arg BASE=... . That base image is built from osrf/ros:noetic-desktop-full, whose ROS apt source (http://snapshots.ros.org/noetic/final/ubuntu) now answers 403 Forbidden, so the Dockerfile also replaces that source with http://packages.ros.org/ros/ubuntu (focal) and the current ROS signing key. The result above is unchanged.
-- CI result: CI_PENDING
+- CI result: GitHub Actions run 50681543881 succeeded; image pushed to ghcr.io/opensourceroboticsrepos/hongbiaoz__dsv_planner:demo.
